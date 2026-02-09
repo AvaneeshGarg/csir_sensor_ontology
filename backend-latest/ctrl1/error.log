@@ -1,0 +1,17 @@
+[2025-05-30 07:17:10] LDNPL106: Invalid Secret Key | Context: {"description":"Invalid secret: "}
+[2025-05-30 07:30:19] LDNPL404: Sensor metadata not found for id: 1
+[2025-05-30 07:32:21] LDNPL109d: Supabase Error | Context: {"description":"{}"}
+[2025-05-30 07:37:03] LDNPL109d: Supabase Error | Context: {"description":"{}","http_code":404,"curl_error":""}
+[2025-05-30 07:38:10] LDNPL109d: Supabase Error | Context: {"description":"{\"code\":\"PGRST204\",\"details\":null,\"hint\":null,\"message\":\"Could not find the 'Spike' column of 'data_main' in the schema cache\"}","http_code":400,"curl_error":""}
+[2025-05-30 07:40:00] LDNPL100: Firebase Error | Context: {"description":"{\n  \"error\" : \"Permission denied\"\n}\n"}
+[2025-05-30 08:13:29] LDNPL102: Missing field: Temperature(K) | Context: {"field_name":"Temperature(K)"}
+[2025-05-30 09:20:14] LDNPL404: Sensor metadata not found for id: 1001
+[2025-05-30 09:21:33] LDNPL404: Sensor metadata not found for id: 1001
+[2026-02-09 15:47:21 IST] LDNPL106: Invalid Secret Key | Context: {"description":"Invalid secret: wrong_secret"}
+[2026-02-09 15:49:26 IST] LDNPL106: Invalid Secret Key | Context: {"description":"Invalid secret: "}
+[2026-02-09 15:49:35 IST] LDNPL106: Invalid Secret Key | Context: {"description":"Invalid secret: "}
+[2026-02-09 15:50:36 IST] LDNPL106: Invalid Secret Key | Context: {"description":"Invalid secret: "}
+[2026-02-09 15:52:04 IST] LDNPL106: Invalid Secret Key | Context: {"description":"Invalid secret: "}
+[2026-02-09 15:54:24 IST] LDNPL102: Missing field: sensor_unique_id | Context: {"field_name":"sensor_unique_id"}
+[2026-02-09 15:57:31 IST] LDNPL106: Invalid Secret Key | Context: {"description":"Invalid secret: "}
+[2026-02-09 16:00:06 IST] LDNPL102: Missing field: sensor_unique_id | Context: {"field_name":"sensor_unique_id"}
