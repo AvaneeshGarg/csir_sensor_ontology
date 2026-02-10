@@ -1,7 +1,10 @@
 import React, { useState, useEffect } from 'react';
 import SensorSync from '../../assets/SensorSync Portal.png';
 
-const API_BASE = 'https://lostdevs.io/ctrl2/beans/rtdbms.php?type=';
+import API_BASE_URL from '../../config';
+
+// Note: Ensure API_BASE_URL + '/beans/rtdbms.php?type=' matches your backend structure
+const API_BASE = `${API_BASE_URL}/beans/rtdbms.php?type=`;
 
 const Dashboard = () => {
   const [sensors, setSensors] = useState([]);
@@ -16,7 +19,7 @@ const Dashboard = () => {
   useEffect(() => {
     const fetchSensors = async () => {
       try {
-        const res = await fetch('https://lostdevs.io/ctrl2/beans/getSensors.php');
+        const res = await fetch(`${API_BASE_URL}/beans/getSensors.php`);
         const data = await res.json();
         if (Array.isArray(data)) {
           setSensors(data);

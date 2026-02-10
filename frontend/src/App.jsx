@@ -448,10 +448,11 @@ const CSIRSensorSyncPortal = ({ onAuthSuccess }) => {
               {successMessage && <div className="csir-success-message">{successMessage}</div>}
               <form onSubmit={handleSubmit}>
                 <div className="csir-form-group">
-                  <label className="csir-label">
+                  <label htmlFor="emailId" className="csir-label">
                     Email ID <span className="csir-required">*</span>
                   </label>
                   <input
+                    id="emailId"
                     type="email"
                     name="emailId"
                     value={formData.emailId}
@@ -468,8 +469,9 @@ const CSIRSensorSyncPortal = ({ onAuthSuccess }) => {
                 </div>
                 {authMode === 'register' && (
                   <div className="csir-form-group">
-                    <label className="csir-label">Full Name</label>
+                    <label htmlFor="fullName" className="csir-label">Full Name</label>
                     <input
+                      id="fullName"
                       type="text"
                       name="fullName"
                       value={formData.fullName}
@@ -479,10 +481,11 @@ const CSIRSensorSyncPortal = ({ onAuthSuccess }) => {
                   </div>
                 )}
                 <div className="csir-form-group">
-                  <label className="csir-label">
+                  <label htmlFor="password" className="csir-label">
                     {authMode === 'register' ? 'Create Password' : 'Password'} <span className="csir-required">*</span>
                   </label>
                   <input
+                    id="password"
                     type="password"
                     name="password"
                     value={formData.password}
@@ -499,8 +502,9 @@ const CSIRSensorSyncPortal = ({ onAuthSuccess }) => {
                 </div>
                 {authMode === 'register' && (
                   <div className="csir-form-group">
-                    <label className="csir-label">Confirm Password</label>
+                    <label htmlFor="confirmPassword" className="csir-label">Confirm Password</label>
                     <input
+                      id="confirmPassword"
                       type="password"
                       name="confirmPassword"
                       value={formData.confirmPassword}
@@ -510,11 +514,12 @@ const CSIRSensorSyncPortal = ({ onAuthSuccess }) => {
                   </div>
                 )}
                 <div className="csir-form-group">
-                  <label className="csir-label">
+                  <label htmlFor="captcha" className="csir-label">
                     Captcha <span className="csir-required">*</span>
                   </label>
                   <div className="csir-captcha-container">
                     <input
+                      id="captcha"
                       type="text"
                       name="captcha"
                       value={formData.captcha}
